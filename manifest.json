@@ -1,0 +1,16 @@
+{
+  "short_name": "Nesting Bestie",
+  "name": "Nesting Bestie: Your Kansas Aid Navigator",
+  "description": "An intelligent assistant to help Kansas residents discover and understand their eligibility for various state and local assistance programs.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#475569",
+  "background_color": "#ffffff"
+}
